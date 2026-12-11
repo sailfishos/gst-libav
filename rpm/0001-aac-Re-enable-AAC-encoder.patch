@@ -8,10 +8,10 @@ Subject: [PATCH] aac: Re-enable AAC encoder
  1 file changed, 1 insertion(+), 12 deletions(-)
 
 diff --git a/subprojects/gst-libav/ext/libav/gstavaudenc.c b/subprojects/gst-libav/ext/libav/gstavaudenc.c
-index af22b07ecdc62bff6abfafde405f579a92c611a3..54870869648b81da547a40a531f0c31398e90a50 100644
+index bb320bc2be9d65d0afc0516e163bee0b2aa903a1..cfd130ca2d01945566fe18cac775feeeb54174ad 100644
 --- a/subprojects/gst-libav/ext/libav/gstavaudenc.c
 +++ b/subprojects/gst-libav/ext/libav/gstavaudenc.c
-@@ -809,7 +809,6 @@ gst_ffmpegaudenc_register (GstPlugin * plugin)
+@@ -830,7 +830,6 @@ gst_ffmpegaudenc_register (GstPlugin * plugin)
  
    while ((in_plugin = (AVCodec *) av_codec_iterate (&i))) {
      gchar *type_name;
@@ -19,7 +19,7 @@ index af22b07ecdc62bff6abfafde405f579a92c611a3..54870869648b81da547a40a531f0c313
  
      /* Skip non-AV codecs */
      if (in_plugin->type != AVMEDIA_TYPE_AUDIO)
-@@ -879,17 +878,7 @@ gst_ffmpegaudenc_register (GstPlugin * plugin)
+@@ -901,17 +900,7 @@ gst_ffmpegaudenc_register (GstPlugin * plugin)
        }
      }
  
